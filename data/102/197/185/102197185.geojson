@@ -1,5 +1,5 @@
 {
-  "id": "102197185",
+  "id": 102197185,
   "type": "Feature",
   "properties": {
     "addr:full":"248 State Line Rd Blue Eye AR 65611",
@@ -52,7 +52,7 @@
             "venue_id":"102197185"
         }
     ],
-    "wof:id":"102197185",
+    "wof:id":102197185,
     "wof:lastmodified":1472630173,
     "wof:name":"Mt Olivet Free Will Baptist",
     "wof:parent_id":-1,

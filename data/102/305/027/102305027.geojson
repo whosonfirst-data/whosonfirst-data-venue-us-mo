@@ -1,5 +1,5 @@
 {
-  "id": "102305027",
+  "id": 102305027,
   "type": "Feature",
   "properties": {
     "addr:full":"176 Anderson Ln Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102305027"
         }
     ],
-    "wof:id":"102305027",
+    "wof:id":102305027,
     "wof:lastmodified":1472630173,
     "wof:name":"Now Realty",
     "wof:parent_id":-1,

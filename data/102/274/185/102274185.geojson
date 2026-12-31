@@ -1,5 +1,5 @@
 {
-  "id": "102274185",
+  "id": 102274185,
   "type": "Feature",
   "properties": {
     "addr:full":"1384 State Hwy 13 Blue Eye AR 65611",
@@ -51,7 +51,7 @@
             "venue_id":"102274185"
         }
     ],
-    "wof:id":"102274185",
+    "wof:id":102274185,
     "wof:lastmodified":1472630173,
     "wof:name":"Branson Concrete Finishers",
     "wof:parent_id":-1,

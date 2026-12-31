@@ -1,5 +1,5 @@
 {
-  "id": "102204577",
+  "id": 102204577,
   "type": "Feature",
   "properties": {
     "addr:full":"86 S Ridge Ln Blue Eye AR 65611",
@@ -51,7 +51,7 @@
             "venue_id":"102204577"
         }
     ],
-    "wof:id":"102204577",
+    "wof:id":102204577,
     "wof:lastmodified":1472630173,
     "wof:name":"Marine Specialists",
     "wof:parent_id":-1,

@@ -1,5 +1,5 @@
 {
-  "id": "102260937",
+  "id": 102260937,
   "type": "Feature",
   "properties": {
     "addr:full":"1330 Co Rd 7320 Caulfield AR 65626",
@@ -52,7 +52,7 @@
             "venue_id":"102260937"
         }
     ],
-    "wof:id":"102260937",
+    "wof:id":102260937,
     "wof:lastmodified":1472630173,
     "wof:name":"Big Springs Farm",
     "wof:parent_id":-1,

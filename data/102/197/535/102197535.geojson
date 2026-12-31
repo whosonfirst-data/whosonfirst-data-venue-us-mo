@@ -1,5 +1,5 @@
 {
-  "id": "102197535",
+  "id": 102197535,
   "type": "Feature",
   "properties": {
     "addr:full":"147 US Hwy 160 Caulfield AR 65626",
@@ -50,7 +50,7 @@
             "venue_id":"102197535"
         }
     ],
-    "wof:id":"102197535",
+    "wof:id":102197535,
     "wof:lastmodified":1472630173,
     "wof:name":"Automobile Tire",
     "wof:parent_id":-1,

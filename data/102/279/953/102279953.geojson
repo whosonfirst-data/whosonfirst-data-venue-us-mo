@@ -1,5 +1,5 @@
 {
-  "id": "102279953",
+  "id": 102279953,
   "type": "Feature",
   "properties": {
     "addr:full":"599 US Hwy 160 Caulfield AR 65626",
@@ -47,7 +47,7 @@
             "venue_id":"102279953"
         }
     ],
-    "wof:id":"102279953",
+    "wof:id":102279953,
     "wof:lastmodified":1472630173,
     "wof:name":"Cricket's Hair Care",
     "wof:parent_id":-1,

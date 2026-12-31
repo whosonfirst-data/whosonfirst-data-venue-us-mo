@@ -1,5 +1,5 @@
 {
-  "id": "102232859",
+  "id": 102232859,
   "type": "Feature",
   "properties": {
     "addr:full":"235 S Lakeshore Dr Blue Eye AR 65611",
@@ -51,7 +51,7 @@
             "venue_id":"102232859"
         }
     ],
-    "wof:id":"102232859",
+    "wof:id":102232859,
     "wof:lastmodified":1472630173,
     "wof:name":"Mary Kay Cosmetics",
     "wof:parent_id":-1,

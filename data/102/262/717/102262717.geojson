@@ -1,5 +1,5 @@
 {
-  "id": "102262717",
+  "id": 102262717,
   "type": "Feature",
   "properties": {
     "addr:full":"11881 Co Rd 7690 Caulfield AR 65626",
@@ -50,7 +50,7 @@
             "venue_id":"102262717"
         }
     ],
-    "wof:id":"102262717",
+    "wof:id":102262717,
     "wof:lastmodified":1472630173,
     "wof:name":"Ross Construction",
     "wof:parent_id":-1,

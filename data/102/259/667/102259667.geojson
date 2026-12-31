@@ -1,5 +1,5 @@
 {
-  "id": "102259667",
+  "id": 102259667,
   "type": "Feature",
   "properties": {
     "addr:full":"59 Spinwheel Ln Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102259667"
         }
     ],
-    "wof:id":"102259667",
+    "wof:id":102259667,
     "wof:lastmodified":1511318290,
     "wof:name":"Wings",
     "wof:parent_id":-1,

@@ -1,5 +1,5 @@
 {
-  "id": "102249769",
+  "id": 102249769,
   "type": "Feature",
   "properties": {
     "addr:full":"91 Shady Place Ln Blue Eye AR 65611",
@@ -52,7 +52,7 @@
             "venue_id":"102249769"
         }
     ],
-    "wof:id":"102249769",
+    "wof:id":102249769,
     "wof:lastmodified":1472630173,
     "wof:name":"Griffin Construction Co Inc",
     "wof:parent_id":-1,

@@ -1,5 +1,5 @@
 {
-  "id": "102303541",
+  "id": 102303541,
   "type": "Feature",
   "properties": {
     "addr:full":"7933 State Hwy 86 Blue Eye AR 65611",
@@ -51,7 +51,7 @@
             "venue_id":"102303541"
         }
     ],
-    "wof:id":"102303541",
+    "wof:id":102303541,
     "wof:lastmodified":1472630173,
     "wof:name":"Jj Junction",
     "wof:parent_id":-1,

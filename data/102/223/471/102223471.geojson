@@ -1,5 +1,5 @@
 {
-  "id": "102223471",
+  "id": 102223471,
   "type": "Feature",
   "properties": {
     "addr:full":"1742 State Hwy Jj Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102223471"
         }
     ],
-    "wof:id":"102223471",
+    "wof:id":102223471,
     "wof:lastmodified":1472630173,
     "wof:name":"Elwood Leasing",
     "wof:parent_id":-1,

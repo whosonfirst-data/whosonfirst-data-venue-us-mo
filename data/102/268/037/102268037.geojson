@@ -1,5 +1,5 @@
 {
-  "id": "102268037",
+  "id": 102268037,
   "type": "Feature",
   "properties": {
     "addr:full":"846 Shore Point Rd Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102268037"
         }
     ],
-    "wof:id":"102268037",
+    "wof:id":102268037,
     "wof:lastmodified":1472630173,
     "wof:name":"Taylor Made Construction LLC",
     "wof:parent_id":-1,

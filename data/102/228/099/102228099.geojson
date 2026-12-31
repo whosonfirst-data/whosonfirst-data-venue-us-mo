@@ -1,5 +1,5 @@
 {
-  "id": "102228099",
+  "id": 102228099,
   "type": "Feature",
   "properties": {
     "addr:full":"13981 Co Rd 7390 Caulfield AR 65626",
@@ -50,7 +50,7 @@
             "venue_id":"102228099"
         }
     ],
-    "wof:id":"102228099",
+    "wof:id":102228099,
     "wof:lastmodified":1472630173,
     "wof:name":"S & D Builders",
     "wof:parent_id":-1,

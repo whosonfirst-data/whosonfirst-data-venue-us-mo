@@ -1,5 +1,5 @@
 {
-  "id": "102281249",
+  "id": 102281249,
   "type": "Feature",
   "properties": {
     "addr:full":"4830 State Hwy 86 Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102281249"
         }
     ],
-    "wof:id":"102281249",
+    "wof:id":102281249,
     "wof:lastmodified":1472630173,
     "wof:name":"Twin Island Insurance & Invstm",
     "wof:parent_id":-1,

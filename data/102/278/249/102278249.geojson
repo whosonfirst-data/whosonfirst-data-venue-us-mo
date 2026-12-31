@@ -1,5 +1,5 @@
 {
-  "id": "102278249",
+  "id": 102278249,
   "type": "Feature",
   "properties": {
     "addr:full":"341 State Hwy 13 Blue Eye AR 65611",
@@ -49,7 +49,7 @@
             "venue_id":"102278249"
         }
     ],
-    "wof:id":"102278249",
+    "wof:id":102278249,
     "wof:lastmodified":1472630173,
     "wof:name":"Blue Eye Chiropractic",
     "wof:parent_id":-1,

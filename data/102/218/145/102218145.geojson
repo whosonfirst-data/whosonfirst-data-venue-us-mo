@@ -1,5 +1,5 @@
 {
-  "id": "102218145",
+  "id": 102218145,
   "type": "Feature",
   "properties": {
     "addr:full":"268 US Hwy 160 Caulfield AR 65626",
@@ -50,7 +50,7 @@
             "venue_id":"102218145"
         }
     ],
-    "wof:id":"102218145",
+    "wof:id":102218145,
     "wof:lastmodified":1472630173,
     "wof:name":"Crider Church Of Christ",
     "wof:parent_id":-1,

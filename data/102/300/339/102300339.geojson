@@ -1,5 +1,5 @@
 {
-  "id": "102300339",
+  "id": 102300339,
   "type": "Feature",
   "properties": {
     "addr:full":"169 Cambridge Dr Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102300339"
         }
     ],
-    "wof:id":"102300339",
+    "wof:id":102300339,
     "wof:lastmodified":1472630173,
     "wof:name":"M & P Carpet Care",
     "wof:parent_id":-1,

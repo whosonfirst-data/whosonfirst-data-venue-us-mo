@@ -1,5 +1,5 @@
 {
-  "id": "102294059",
+  "id": 102294059,
   "type": "Feature",
   "properties": {
     "addr:full":"6353 State Hwy 86 Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102294059"
         }
     ],
-    "wof:id":"102294059",
+    "wof:id":102294059,
     "wof:lastmodified":1472630174,
     "wof:name":"Calvary Temple Full Gospel",
     "wof:parent_id":-1,

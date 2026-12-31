@@ -1,5 +1,5 @@
 {
-  "id": "102252961",
+  "id": 102252961,
   "type": "Feature",
   "properties": {
     "addr:full":"100 State Hwy 13 Blue Eye AR 65611",
@@ -52,7 +52,7 @@
             "venue_id":"102252961"
         }
     ],
-    "wof:id":"102252961",
+    "wof:id":102252961,
     "wof:lastmodified":1511320777,
     "wof:name":"US Post Office",
     "wof:parent_id":-1,

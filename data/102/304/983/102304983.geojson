@@ -1,5 +1,5 @@
 {
-  "id": "102304983",
+  "id": 102304983,
   "type": "Feature",
   "properties": {
     "addr:full":"192 Moore Ln Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102304983"
         }
     ],
-    "wof:id":"102304983",
+    "wof:id":102304983,
     "wof:lastmodified":1472630173,
     "wof:name":"Maid In Ozarks Inc",
     "wof:parent_id":-1,

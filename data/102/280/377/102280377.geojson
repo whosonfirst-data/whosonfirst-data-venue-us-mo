@@ -1,5 +1,5 @@
 {
-  "id": "102280377",
+  "id": 102280377,
   "type": "Feature",
   "properties": {
     "addr:full":"10062 State Hwy 86 Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102280377"
         }
     ],
-    "wof:id":"102280377",
+    "wof:id":102280377,
     "wof:lastmodified":1472630173,
     "wof:name":"Lentz's Tree Svc",
     "wof:parent_id":-1,

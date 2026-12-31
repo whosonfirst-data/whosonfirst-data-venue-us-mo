@@ -1,5 +1,5 @@
 {
-  "id": "102260301",
+  "id": 102260301,
   "type": "Feature",
   "properties": {
     "addr:full":"658 State Hwy Ee Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102260301"
         }
     ],
-    "wof:id":"102260301",
+    "wof:id":102260301,
     "wof:lastmodified":1472630173,
     "wof:name":"Blue Eye School Superintendent",
     "wof:parent_id":-1,

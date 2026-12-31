@@ -1,5 +1,5 @@
 {
-  "id": "102210659",
+  "id": 102210659,
   "type": "Feature",
   "properties": {
     "addr:full":"1156 State Hwy Jj Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102210659"
         }
     ],
-    "wof:id":"102210659",
+    "wof:id":102210659,
     "wof:lastmodified":1472630173,
     "wof:name":"Blue Eye Summer Youth Sports",
     "wof:parent_id":-1,

@@ -1,5 +1,5 @@
 {
-  "id": "102295589",
+  "id": 102295589,
   "type": "Feature",
   "properties": {
     "addr:full":"344 Gibson Ln Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102295589"
         }
     ],
-    "wof:id":"102295589",
+    "wof:id":102295589,
     "wof:lastmodified":1472630173,
     "wof:name":"Gibson Law Office",
     "wof:parent_id":-1,

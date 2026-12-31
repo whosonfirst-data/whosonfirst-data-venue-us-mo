@@ -1,5 +1,5 @@
 {
-  "id": "102242899",
+  "id": 102242899,
   "type": "Feature",
   "properties": {
     "addr:full":"138 State Hwy Ee Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102242899"
         }
     ],
-    "wof:id":"102242899",
+    "wof:id":102242899,
     "wof:lastmodified":1472630173,
     "wof:name":"Blue Eye Lions Community Ctr",
     "wof:parent_id":-1,

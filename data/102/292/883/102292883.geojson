@@ -1,5 +1,5 @@
 {
-  "id": "102292883",
+  "id": 102292883,
   "type": "Feature",
   "properties": {
     "addr:full":"1606 US Hwy 160 Caulfield AR 65626",
@@ -50,7 +50,7 @@
             "venue_id":"102292883"
         }
     ],
-    "wof:id":"102292883",
+    "wof:id":102292883,
     "wof:lastmodified":1472630173,
     "wof:name":"Dans Cleaning Service",
     "wof:parent_id":-1,

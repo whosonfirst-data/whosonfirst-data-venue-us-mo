@@ -1,5 +1,5 @@
 {
-  "id": "102221771",
+  "id": 102221771,
   "type": "Feature",
   "properties": {
     "addr:full":"261 Post Oak Dr Blue Eye AR 65611",
@@ -50,7 +50,7 @@
             "venue_id":"102221771"
         }
     ],
-    "wof:id":"102221771",
+    "wof:id":102221771,
     "wof:lastmodified":1472630173,
     "wof:name":"Shalon Investments LLC",
     "wof:parent_id":-1,

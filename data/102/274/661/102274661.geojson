@@ -1,5 +1,5 @@
 {
-  "id": "102274661",
+  "id": 102274661,
   "type": "Feature",
   "properties": {
     "addr:full":"139 State Hwy 13 Blue Eye AR 65611",
@@ -49,7 +49,7 @@
             "venue_id":"102274661"
         }
     ],
-    "wof:id":"102274661",
+    "wof:id":102274661,
     "wof:lastmodified":1472630173,
     "wof:name":"State Line Liquor",
     "wof:parent_id":-1,

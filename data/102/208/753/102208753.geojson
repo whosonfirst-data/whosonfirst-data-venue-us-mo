@@ -1,5 +1,5 @@
 {
-  "id": "102208753",
+  "id": 102208753,
   "type": "Feature",
   "properties": {
     "addr:full":"11863 State Hwy 86 Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102208753"
         }
     ],
-    "wof:id":"102208753",
+    "wof:id":102208753,
     "wof:lastmodified":1472630173,
     "wof:name":"Dairy Land",
     "wof:parent_id":-1,

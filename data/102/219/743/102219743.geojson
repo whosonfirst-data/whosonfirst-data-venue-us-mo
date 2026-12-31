@@ -1,5 +1,5 @@
 {
-  "id": "102219743",
+  "id": 102219743,
   "type": "Feature",
   "properties": {
     "addr:full":"483 Doc Miller Rd Blue Eye AR 65611",
@@ -47,7 +47,7 @@
             "venue_id":"102219743"
         }
     ],
-    "wof:id":"102219743",
+    "wof:id":102219743,
     "wof:lastmodified":1472630173,
     "wof:name":"Branson Destination Mgmt",
     "wof:parent_id":-1,

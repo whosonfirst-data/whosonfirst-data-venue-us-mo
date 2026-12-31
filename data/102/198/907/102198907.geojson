@@ -1,5 +1,5 @@
 {
-  "id": "102198907",
+  "id": 102198907,
   "type": "Feature",
   "properties": {
     "addr:full":"2078 US Hwy 160 Caulfield AR 65626",
@@ -52,7 +52,7 @@
             "venue_id":"102198907"
         }
     ],
-    "wof:id":"102198907",
+    "wof:id":102198907,
     "wof:lastmodified":1472630173,
     "wof:name":"Hardy Boy's Mini-Backhoe Svc",
     "wof:parent_id":-1,
